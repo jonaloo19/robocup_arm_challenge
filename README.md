@@ -26,7 +26,7 @@ cd robocup_arm_challenge
 
 ```bash
 chmod +x arm_setup.sh
-./install_ros2_humble.sh
+./arm_setup.sh
 ```
 
 The `arm_setup.sh` bootstraps the WSL2 Ubuntu 20.04 environment by installing ROS Noetic and ARM Gazebo dependencies, cloning the required repos, and building the catkin workspace.
