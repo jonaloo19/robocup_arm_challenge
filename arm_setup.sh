@@ -39,6 +39,7 @@ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' \
   --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
 
 sudo apt-get update
+
 sudo apt-get install -y --no-install-recommends \
   build-essential cmake git libpoco-dev libeigen3-dev \
   apt-utils tmux less sudo nano xterm \
@@ -49,6 +50,10 @@ sudo apt-get install -y --no-install-recommends \
   ros-noetic-joint-trajectory-controller ros-noetic-joint-state-controller \
   ros-noetic-gripper-action-controller ros-noetic-position-controllers \
   ros-noetic-gazebo-ros ros-noetic-gazebo-plugins \
+  ros-noetic-combined-robot-hw \
+  ros-noetic-ros-control \
+  ros-noetic-ros-controllers \
+  ros-noetic-boost-sml \
   python3-rosdep
 
 if [ ! -e /usr/bin/python ]; then
