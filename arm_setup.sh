@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+#Stop on error and catch undefined variables
+set -euo pipefail
+
 # Re-exec with bash if invoked via sh or another shell.
 if [ -z "${BASH_VERSION:-}" ]; then
   echo "This script must be run with bash." >&2
