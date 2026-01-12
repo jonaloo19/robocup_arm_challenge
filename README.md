@@ -86,3 +86,18 @@ python ur5_arm_test.py
 ```
 [video2.mp4](./media/video2.mp4)
 ![video2.gif](./media/video2.gif)
+
+
+## Kill ROS
+
+Stops existing ROS/Gazebo processes before relaunching to avoid conflicts like multiple action servers or duplicate topic publishers.
+
+```bash
+chmod +x killros.sh
+```
+Note: One-time setup to make the script executable.
+
+```bash
+./killros.sh
+```
+Note: Terminates running ROS/Gazebo processes.
